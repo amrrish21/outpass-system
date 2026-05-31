@@ -1,0 +1,109 @@
+*{
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+  margin:0;
+  padding:0;
+  min-height:100vh;
+  background: linear-gradient(135deg, #2c7be5, #00c6ff);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* MAIN FORM BOX */
+.box{
+  width:360px;
+  background:#ffffff;
+  padding:25px 22px;
+  border-radius:12px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  animation: fadeIn 0.6s ease;
+}
+
+/* HEADING */
+.box h2{
+  text-align:center;
+  margin-bottom:18px;
+  color:#2c7be5;
+  letter-spacing:1px;
+}
+
+/* INPUTS + SELECT */
+.box input,
+.box select{
+  width:100%;
+  padding:10px 12px;
+  margin:8px 0;
+  border-radius:6px;
+  border:1px solid #ccc;
+  font-size:14px;
+  outline:none;
+  transition: 0.2s;
+}
+
+.box input:focus,
+.box select:focus{
+  border-color:#2c7be5;
+  box-shadow:0 0 0 2px rgba(44,123,229,0.15);
+}
+
+/* READONLY */
+.box input[readonly]{
+  background:#f5f7fa;
+  color:#555;
+}
+
+/* BUTTON */
+.box button{
+  width:100%;
+  margin-top:14px;
+  padding:11px;
+  border:none;
+  border-radius:6px;
+  background:#2c7be5;
+  color:#fff;
+  font-size:15px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.25s;
+}
+
+.box button:hover{
+  background:#1a5dcc;
+  transform: translateY(-1px);
+}
+
+/* GUARDIAN INPUT (smooth) */
+#guardian{
+  animation: slideDown 0.3s ease;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+  from{opacity:0; transform:scale(0.95);}
+  to{opacity:1; transform:scale(1);}
+}
+
+@keyframes slideDown{
+  from{opacity:0; transform:translateY(-5px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* MOBILE FRIENDLY */
+@media(max-width:420px){
+  .box{
+    width:92%;
+  }
+}
+
+.powered {
+    position: fixed;
+    bottom: 15px;
+    right: 20px;
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+}
